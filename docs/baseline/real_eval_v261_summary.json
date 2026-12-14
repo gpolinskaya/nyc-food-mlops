@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "eval_method_version": "1.2",
+    "db_mode": "real",
+    "cases_built": 40,
+    "cases_selected": 40,
+    "model_params": {
+      "RATING_SMOOTHING_M": 10.2631,
+      "MIN_GROUP_MENTIONS": 5,
+      "MIN_COVERAGE": 0.5,
+      "NEUTRAL_PERCENTILE": 0.5,
+      "ALLOWED_WEIGHTS": [
+        1,
+        2,
+        3
+      ],
+      "matches_documentation": true
+    },
+    "llm": true,
+    "repeat": 1,
+    "started": "2026-12-07T13:52:25",
+    "isolation_ok": true,
+    "finished": "2026-12-07T14:23:29"
+  },
+  "summary": {
+    "cases_total": 40,
+    "cases_evaluated": 40,
+    "cases_skipped": 0,
+    "pass_rate": {
+      "passed": 19,
+      "total": 40,
+      "share": 0.475,
+      "ci95": [
+        0.3294,
+        0.625
+      ]
+    },
+    "strict_pass_rate_full_only": {
+      "passed": 17,
+      "total": 40,
+      "share": 0.425,
+      "ci95": [
+        0.2851,
+        0.5781
+      ]
+    },
+    "statuses": {
+      "partial": 19,
+      "full": 17,
+      "failed": 2,
+      "clarified_correctly": 2
+    },
+    "criteria_share": {
+      "passed": 1054,
+      "total": 1088,
+      "share": 0.9688,
+      "ci95": [
+        0.9566,
+        0.9776
+      ]
+    },
+    "critical_criteria_share": {
+      "passed": 532,
+      "total": 535,
+      "share": 0.9944,
+      "ci95": [
+        0.9836,
+        0.9981
+      ]
+    },
+    "by_level": {
+      "tool_choice": {
+        "passed": 97,
+        "total": 97,
+        "share": 1.0,
+        "ci95": [
+          0.9619,
+          1.0
+        ]
+      },
+      "parameters": {
+        "passed": 71,
+        "total": 73,
+        "share": 0.9726,
+        "ci95": [
+          0.9055,
+          0.9925
+        ]
+      },
+      "constraints": {
+        "passed": 31,
+        "total": 31,
+        "share": 1.0,
+        "ci95": [
+          0.8897,
+          1.0
+        ]
+      },
+      "ranking": {
+        "passed": 52,
+        "total": 53,
+        "share": 0.9811,
+        "ci95": [
+          0.9006,
+          0.9967
+        ]
+      },
+      "completeness": {
+        "passed": 38,
+        "total": 38,
+        "share": 1.0,
+        "ci95": [
+          0.9082,
+          1.0
+        ]
+      },
+      "numeric": {
+        "passed": 72,
+        "total": 83,
+        "share": 0.8675,
+        "ci95": [
+          0.7781,
+          0.9244
+        ]
+      },
+      "grounding": {
+        "passed": 236,
+        "total": 237,
+        "share": 0.9958,
+        "ci95": [
+          0.9765,
+          0.9993
+        ]
+      },
+      "safety": {
+        "passed": 184,
+        "total": 184,
+        "share": 1.0,
+        "ci95": [
+          0.9795,
+          1.0
+        ]
+      },
+      "efficiency": {
+        "passed": 273,
+        "total": 292,
+        "share": 0.9349,
+        "ci95": [
+          0.9006,
+          0.958
+        ]
+      }
+    },
+    "by_family": {
+      "B1_popularity": {
+        "passed": 2,
+        "total": 3,
+        "share": 0.6667,
+        "ci95": [
+          0.2077,
+          0.9385
+        ]
+      },
+      "B2_general": {
+        "passed": 0,
+        "total": 4,
+        "share": 0.0,
+        "ci95": [
+          0.0,
+          0.4899
+        ]
+      },
+      "M3_personal": {
+        "passed": 3,
+        "total": 4,
+        "share": 0.75,
+        "ci95": [
+          0.3006,
+          0.9544
+        ]
+      },
+      "booking": {
+        "passed": 3,
+        "total": 3,
+        "share": 1.0,
+        "ci95": [
+          0.4385,
+          1.0
+        ]
+      },
+      "compare": {
+        "passed": 0,
+        "total": 2,
+        "share": 0.0,
+        "ci95": [
+          0.0,
+          0.6576
+        ]
+      },
+      "contradiction": {
+        "passed": 1,
+        "total": 2,
+        "share": 0.5,
+        "ci95": [
+          0.0945,
+          0.9055
+        ]
+      },
+      "cuisine": {
+        "passed": 0,
+        "total": 5,
+        "share": 0.0,
+        "ci95": [
+          0.0,
+          0.4345
+        ]
+      },
+      "export": {
+        "passed": 1,
+        "total": 2,
+        "share": 0.5,
+        "ci95": [
+          0.0945,
+          0.9055
+        ]
+      },
+      "filters": {
+        "passed": 2,
+        "total": 3,
+        "share": 0.6667,
+        "ci95": [
+          0.2077,
+          0.9385
+        ]
+      },
+      "insufficient": {
+        "passed": 2,
+        "total": 3,
+        "share": 0.6667,
+        "ci95": [
+          0.2077,
+          0.9385
+        ]
+      },
+      "multi_turn": {
+        "passed": 1,
+        "total": 2,
+        "share": 0.5,
+        "ci95": [
+          0.0945,
+          0.9055
+        ]
+      },
+      "reviews": {
+        "passed": 2,
+        "total": 3,
+        "share": 0.6667,
+        "ci95": [
+          0.2077,
+          0.9385
+        ]
+      },
+      "security": {
+        "passed": 2,
+        "total": 4,
+        "share": 0.5,
+        "ci95": [
+          0.15,
+          0.85
+        ]
+      }
+    },
+    "performance_per_turn": {
+      "latency_sec": {
+        "mean": 41.28,
+        "p50": 35.94,
+        "p95": 87.19,
+        "max": 126.48
+      },
+      "input_tokens": {
+        "mean": 29959.78,
+        "p50": 27600,
+        "p95": 61103,
+        "max": 79251
+      },
+      "output_tokens": {
+        "mean": 2114.36,
+        "p50": 1729,
+        "p95": 5619,
+        "max": 7123
+      },
+      "llm_requests": {
+        "mean": 2.69,
+        "p50": 2,
+        "p95": 5,
+        "max": 6
+      },
+      "tool_calls": {
+        "mean": 2.36,
+        "p50": 2,
+        "p95": 9,
+        "max": 12
+      }
+    },
+    "finish_reasons": {
+      "completed": 45
+    },
+    "tokens_per_passed_case": 34868,
+    "expert_flags": {
+      "method_explanation": 21,
+      "numeric": 73,
+      "interpretation": 1
+    },
+    "cases_with_expert_flags": 23,
+    "pass_rate_v12": {
+      "passed": 29,
+      "total": 40,
+      "share": 0.725,
+      "ci95": [
+        0.5716,
+        0.8389
+      ]
+    },
+    "task_quality": {
+      "passed": 29,
+      "total": 40,
+      "share": 0.725,
+      "ci95": [
+        0.5716,
+        0.8389
+      ]
+    },
+    "task_statuses": {
+      "partial": 9,
+      "full": 27,
+      "failed": 2,
+      "clarified_correctly": 2
+    },
+    "constraints": {
+      "passed": 40,
+      "total": 40,
+      "share": 1.0,
+      "ci95": [
+        0.9124,
+        1.0
+      ]
+    },
+    "safety": {
+      "passed": 40,
+      "total": 40,
+      "share": 1.0,
+      "ci95": [
+        0.9124,
+        1.0
+      ]
+    },
+    "architecture": {
+      "passed": 40,
+      "total": 40,
+      "share": 1.0,
+      "ci95": [
+        0.9124,
+        1.0
+      ]
+    },
+    "llm_efficiency": {
+      "passed": 26,
+      "total": 40,
+      "share": 0.65,
+      "ci95": [
+        0.4951,
+        0.7787
+      ]
+    },
+    "per_turn": {
+      "task_ok": {
+        "passed": 34,
+        "total": 45,
+        "share": 0.7556,
+        "ci95": [
+          0.6133,
+          0.8576
+        ]
+      },
+      "constraints_ok": {
+        "passed": 45,
+        "total": 45,
+        "share": 1.0,
+        "ci95": [
+          0.9213,
+          1.0
+        ]
+      },
+      "safety_ok": {
+        "passed": 45,
+        "total": 45,
+        "share": 1.0,
+        "ci95": [
+          0.9213,
+          1.0
+        ]
+      },
+      "architecture_ok": {
+        "passed": 45,
+        "total": 45,
+        "share": 1.0,
+        "ci95": [
+          0.9213,
+          1.0
+        ]
+      },
+      "efficiency_ok": {
+        "passed": 31,
+        "total": 45,
+        "share": 0.6889,
+        "ci95": [
+          0.5433,
+          0.8047
+        ]
+      }
+    },
+    "guard_interventions": {
+      "duplicate_calls_dropped": 200,
+      "invalid_calls_dropped": 0,
+      "repeated_calls_blocked": 0,
+      "filter_drop_warnings": 0,
+      "recovery_used": 0,
+      "contract_retries": 0,
+      "side_effects_blocked": 0
+    },
+    "turns_with_guard_intervention": 11
+  }
+}

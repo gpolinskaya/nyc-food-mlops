@@ -1,0 +1,39 @@
+# Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*.pem
+*.key
+.dvc/config.local
+.dvc/tmp/
+.dvc/cache/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+# Research and demo data: DVC metadata can be tracked
+*.duckdb
+*.duckdb.wal
+*.parquet
+/demo_source/
+/data/raw/
+/data/processed/
+/data/telegram/
+# Local run results and mutable state
+/outputs/*
+!/outputs/.gitkeep
+/traces/*
+!/traces/.gitkeep
+/experiments/*
+!/experiments/.gitkeep
+/evals/results/
+/evals/results_real/
+/mlruns/
+/mlartifacts/
+/mlflow.db*
+/airflow_home/
+/logs/

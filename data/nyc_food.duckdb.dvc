@@ -1,0 +1,5 @@
+outs:
+- md5: 32d2375eb2fbcf4883a585c0ee61e9bd
+  size: 451162112
+  hash: md5
+  path: nyc_food.duckdb

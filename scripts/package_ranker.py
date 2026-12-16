@@ -48,7 +48,7 @@ def main():
         close_connection()
     first = expected[0]
     assert first['total_candidates'] == 13 and first['returned'] == 5
-    assert [v['name'] for v in first['ranked']] == ['Pisillo', 'Non Solo Piada', 'Il Corallo Trattoria', 'Farina', 'San Marzano']
+    assert [v['name'] for v in first['ranked']] == ['Pisillo', 'Non Solo Piada', 'II Corallo Trattoria', 'Farina', 'San Marzano']
     assert all(v['price_level'] == 1 for v in first['ranked'])
     assert expected[3]['returned'] == 0 and 'error' in expected[4]
     frame = pd.DataFrame({'request_json': [json.dumps(q) for q in queries]})

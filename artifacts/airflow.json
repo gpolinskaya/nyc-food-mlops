@@ -1,0 +1,1356 @@
+{
+  "dependencies": {
+    "prepare": [],
+    "evaluate": [
+      "prepare"
+    ],
+    "validate": [
+      "evaluate"
+    ],
+    "publish": [
+      "validate"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "manual__2026-12-17T13:47:32.278608+00:00",
+      "states": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "published": true,
+      "candidate": "B2",
+      "passed": true,
+      "required": 10,
+      "scores": {
+        "B1": 4,
+        "B2": 10
+      },
+      "rows": {
+        "B1": [
+          {
+            "id": "01",
+            "ok": false,
+            "actual": [
+              "0x89c258537f207085:0xf25fd164736a3707",
+              "0x89c258545813c6bf:0x8ee1343834123591",
+              "0x89c25854e6657b87:0x1627fdc289dd3acf",
+              "0x89c25854e6657b87:0xed0e40a6b9508db5",
+              "0x89c25854faa8d447:0x100a2b0d8c445c5f"
+            ],
+            "expected": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "status": 200,
+            "request_id": "bcc12d873ba647669cd86d96d4bb65c3",
+            "latency_ms": 118.46
+          },
+          {
+            "id": "02",
+            "ok": false,
+            "actual": [
+              "0x89c258f86feb1ed1:0x6c2c3c20a0a0e151",
+              "0x89c266cf1ad2f943:0x7562bd2d1abef6db",
+              "0x89c25fafaee9041f:0x189e0d820ded1cf",
+              "0x89c25e4bd0beb40f:0x88dfca377e8a536f",
+              "0x89c25e2133f979af:0xa7f358088161d74f"
+            ],
+            "expected": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "status": 200,
+            "request_id": "f64d8f3c27ce4d4497bc1af6d128956d",
+            "latency_ms": 15.01
+          },
+          {
+            "id": "03",
+            "ok": false,
+            "actual": [
+              "0x89c24343ab3c4adf:0xfb7370c49a9db106",
+              "0x89c244353f830641:0x7236f2dccccf97c0",
+              "0x89c25bdedbcaf647:0x469a1d01423a03f2",
+              "0x89c25e9540f32929:0xe9e262856e34ee99",
+              "0x89c2445522653dab:0xbd45b8d4c4d774c9"
+            ],
+            "expected": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "status": 200,
+            "request_id": "ae484cb6794f445989a737b6b9484187",
+            "latency_ms": 17.85
+          },
+          {
+            "id": "04",
+            "ok": false,
+            "actual": [
+              "0x89c28b85f2d7afa1:0xd0488f46c1ea72f7"
+            ],
+            "expected": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "status": 200,
+            "request_id": "490392b9acd54f598bf11c1154e96175",
+            "latency_ms": 12.0
+          },
+          {
+            "id": "05",
+            "ok": false,
+            "actual": [
+              "0x89c24b80f67247dd:0xec047f6a8200e4eb",
+              "0x89c24dc5c008e53b:0x9a32059ed13a9c73",
+              "0x89c24b828b7bec1f:0x5f40ef8de10fc86e",
+              "0x89c24ee689e60415:0xe6ac5a42584af919",
+              "0x89c24db67689c67f:0x3efc60e7847b0269",
+              "0x89c24bb1f341b9b9:0x9233612c1577c221",
+              "0x89c24fcaa8f9f407:0x2ab7e819b2f5c924",
+              "0x89c24dc9fe0e0905:0x48779b18622c4b45",
+              "0x89c24ec3728a0f8d:0xab351a6070cc6174",
+              "0x89c24e7172b09935:0xb24ad477ee0511d5",
+              "0x89c24dce132c593d:0x5f72e9b345084070",
+              "0x89c24c5b5e787f33:0xf9e66638bb513180",
+              "0x89c24c5da9ca654f:0x37dd51598a6a71b6",
+              "0x89c24eb5c0b9e927:0xef1353115b547e4c",
+              "0x89c24c5b856d0d8b:0x3f14f86ddfafa77e",
+              "0x89c24c5aaa944d4b:0x54c8501a9277e236",
+              "0x89c24fd33639a807:0x4418d592e7cb9dbb",
+              "0x89c3b545e3e5efef:0x696cbe1839e489fd",
+              "0x89c24bcc10f356d1:0x5e3b26f5385b085f",
+              "0x89c24c4ff0f4707f:0x766239314691417"
+            ],
+            "expected": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "status": 200,
+            "request_id": "e22fdc760bbd4140a95915ac2fce21ad",
+            "latency_ms": 9.42
+          },
+          {
+            "id": "06",
+            "ok": false,
+            "actual": [
+              "Casa Barilla",
+              "Vapiano NYC",
+              "II Corallo Trattoria",
+              "San Marzano",
+              "Aquamarina"
+            ],
+            "expected": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "status": 200,
+            "request_id": "816a822d7b71458ba2af844855215949",
+            "latency_ms": 10.51
+          },
+          {
+            "id": "07",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "4e8e5e5a928a4581b6bf619b9e8f8da7",
+            "latency_ms": 0.92
+          },
+          {
+            "id": "08",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "0bf0169e54c3484f8be8445688a5631e",
+            "latency_ms": 0.74
+          },
+          {
+            "id": "09",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "ac456130bcfd457fbca6abf1862d5963",
+            "latency_ms": 0.73
+          },
+          {
+            "id": "10",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "6ec8c1fd74044c1eb3e805acb24eb629",
+            "latency_ms": 0.68
+          }
+        ],
+        "B2": [
+          {
+            "id": "01",
+            "ok": true,
+            "actual": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "expected": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "status": 200,
+            "request_id": "d86a407017294be1beb568c218559e98",
+            "latency_ms": 21.97
+          },
+          {
+            "id": "02",
+            "ok": true,
+            "actual": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "expected": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "status": 200,
+            "request_id": "22c5842784e647619df0d007edd10c7f",
+            "latency_ms": 15.48
+          },
+          {
+            "id": "03",
+            "ok": true,
+            "actual": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "expected": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "status": 200,
+            "request_id": "586bf6c424724508949de1f7629329b0",
+            "latency_ms": 13.48
+          },
+          {
+            "id": "04",
+            "ok": true,
+            "actual": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "expected": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "status": 200,
+            "request_id": "02a25b5d4dd34340b319e5902ac2b725",
+            "latency_ms": 12.61
+          },
+          {
+            "id": "05",
+            "ok": true,
+            "actual": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "expected": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "status": 200,
+            "request_id": "9d3f12c09bc546eeb0c25595d36bf8f2",
+            "latency_ms": 9.14
+          },
+          {
+            "id": "06",
+            "ok": true,
+            "actual": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "expected": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "status": 200,
+            "request_id": "15c32441ba184ded951ab34a5c5eea5b",
+            "latency_ms": 9.78
+          },
+          {
+            "id": "07",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "731fdc5cc6bc4afc87ca03190b1c9355",
+            "latency_ms": 0.86
+          },
+          {
+            "id": "08",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "fc61052a64844cce886deff9ae881497",
+            "latency_ms": 0.81
+          },
+          {
+            "id": "09",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "89866aac112a435ba13f62bb3e0faae3",
+            "latency_ms": 0.72
+          },
+          {
+            "id": "10",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "b76f98927dcc47eb9047691356860b5e",
+            "latency_ms": 0.75
+          }
+        ]
+      }
+    },
+    {
+      "run_id": "manual__2026-12-17T13:48:32.278608+00:00",
+      "states": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "failed",
+        "publish": "upstream_failed"
+      },
+      "published": false,
+      "candidate": "B1",
+      "passed": false,
+      "required": 10,
+      "scores": {
+        "B1": 4,
+        "B2": 10
+      },
+      "rows": {
+        "B1": [
+          {
+            "id": "01",
+            "ok": false,
+            "actual": [
+              "0x89c258537f207085:0xf25fd164736a3707",
+              "0x89c258545813c6bf:0x8ee1343834123591",
+              "0x89c25854e6657b87:0x1627fdc289dd3acf",
+              "0x89c25854e6657b87:0xed0e40a6b9508db5",
+              "0x89c25854faa8d447:0x100a2b0d8c445c5f"
+            ],
+            "expected": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "status": 200,
+            "request_id": "4d9aa6f600134f9398a96ab493a8b1e2",
+            "latency_ms": 23.42
+          },
+          {
+            "id": "02",
+            "ok": false,
+            "actual": [
+              "0x89c258f86feb1ed1:0x6c2c3c20a0a0e151",
+              "0x89c266cf1ad2f943:0x7562bd2d1abef6db",
+              "0x89c25fafaee9041f:0x189e0d820ded1cf",
+              "0x89c25e4bd0beb40f:0x88dfca377e8a536f",
+              "0x89c25e2133f979af:0xa7f358088161d74f"
+            ],
+            "expected": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "status": 200,
+            "request_id": "47c8cda8aa2d449c9d40f46f80c77e91",
+            "latency_ms": 14.58
+          },
+          {
+            "id": "03",
+            "ok": false,
+            "actual": [
+              "0x89c24343ab3c4adf:0xfb7370c49a9db106",
+              "0x89c244353f830641:0x7236f2dccccf97c0",
+              "0x89c25bdedbcaf647:0x469a1d01423a03f2",
+              "0x89c25e9540f32929:0xe9e262856e34ee99",
+              "0x89c2445522653dab:0xbd45b8d4c4d774c9"
+            ],
+            "expected": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "status": 200,
+            "request_id": "75e9d29434be4470bf7f49e8773f701c",
+            "latency_ms": 16.84
+          },
+          {
+            "id": "04",
+            "ok": false,
+            "actual": [
+              "0x89c28b85f2d7afa1:0xd0488f46c1ea72f7"
+            ],
+            "expected": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "status": 200,
+            "request_id": "c6ff532cea1940559c3c3e5255be57f1",
+            "latency_ms": 10.05
+          },
+          {
+            "id": "05",
+            "ok": false,
+            "actual": [
+              "0x89c24b80f67247dd:0xec047f6a8200e4eb",
+              "0x89c24dc5c008e53b:0x9a32059ed13a9c73",
+              "0x89c24b828b7bec1f:0x5f40ef8de10fc86e",
+              "0x89c24ee689e60415:0xe6ac5a42584af919",
+              "0x89c24db67689c67f:0x3efc60e7847b0269",
+              "0x89c24bb1f341b9b9:0x9233612c1577c221",
+              "0x89c24fcaa8f9f407:0x2ab7e819b2f5c924",
+              "0x89c24dc9fe0e0905:0x48779b18622c4b45",
+              "0x89c24ec3728a0f8d:0xab351a6070cc6174",
+              "0x89c24e7172b09935:0xb24ad477ee0511d5",
+              "0x89c24dce132c593d:0x5f72e9b345084070",
+              "0x89c24c5b5e787f33:0xf9e66638bb513180",
+              "0x89c24c5da9ca654f:0x37dd51598a6a71b6",
+              "0x89c24eb5c0b9e927:0xef1353115b547e4c",
+              "0x89c24c5b856d0d8b:0x3f14f86ddfafa77e",
+              "0x89c24c5aaa944d4b:0x54c8501a9277e236",
+              "0x89c24fd33639a807:0x4418d592e7cb9dbb",
+              "0x89c3b545e3e5efef:0x696cbe1839e489fd",
+              "0x89c24bcc10f356d1:0x5e3b26f5385b085f",
+              "0x89c24c4ff0f4707f:0x766239314691417"
+            ],
+            "expected": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "status": 200,
+            "request_id": "58e3c02d9bd64776a9d56a1eca21581c",
+            "latency_ms": 9.95
+          },
+          {
+            "id": "06",
+            "ok": false,
+            "actual": [
+              "Casa Barilla",
+              "Vapiano NYC",
+              "II Corallo Trattoria",
+              "San Marzano",
+              "Aquamarina"
+            ],
+            "expected": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "status": 200,
+            "request_id": "120b945b15894cb78db60cc51a5f5a9a",
+            "latency_ms": 9.68
+          },
+          {
+            "id": "07",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "bf7ff70a16b74a4eaf5176626b708f95",
+            "latency_ms": 0.88
+          },
+          {
+            "id": "08",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "efb99a96586346c18effcf94fcfacc21",
+            "latency_ms": 0.96
+          },
+          {
+            "id": "09",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "6c3648b9a0c34058bcf5b422c266900e",
+            "latency_ms": 0.87
+          },
+          {
+            "id": "10",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "6b7a8e717842445c84d2ceaa623a4e16",
+            "latency_ms": 0.72
+          }
+        ],
+        "B2": [
+          {
+            "id": "01",
+            "ok": true,
+            "actual": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "expected": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "status": 200,
+            "request_id": "c8fd3c95a2d247ca84f594faa8cf9c89",
+            "latency_ms": 19.52
+          },
+          {
+            "id": "02",
+            "ok": true,
+            "actual": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "expected": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "status": 200,
+            "request_id": "35ac439634a148ceb8369b9064c98607",
+            "latency_ms": 13.25
+          },
+          {
+            "id": "03",
+            "ok": true,
+            "actual": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "expected": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "status": 200,
+            "request_id": "98bfffa916ea4b4f93074e13e05955cc",
+            "latency_ms": 12.89
+          },
+          {
+            "id": "04",
+            "ok": true,
+            "actual": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "expected": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "status": 200,
+            "request_id": "1a9a396f670c41a4b4d1bced53efba64",
+            "latency_ms": 11.22
+          },
+          {
+            "id": "05",
+            "ok": true,
+            "actual": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "expected": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "status": 200,
+            "request_id": "a909c233fc014723a165881349bbab76",
+            "latency_ms": 9.24
+          },
+          {
+            "id": "06",
+            "ok": true,
+            "actual": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "expected": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "status": 200,
+            "request_id": "e10ee4481605491db6c7b5843698c958",
+            "latency_ms": 9.56
+          },
+          {
+            "id": "07",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "9c6aff8bbdd84e4a8c8b77443ab47987",
+            "latency_ms": 0.86
+          },
+          {
+            "id": "08",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "e57814914bf44050bf739aabb873ef04",
+            "latency_ms": 0.75
+          },
+          {
+            "id": "09",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "1b6a61ec2f5b46b69b7728beb2f4827e",
+            "latency_ms": 0.94
+          },
+          {
+            "id": "10",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "163083f1df9c4a9db4be42851ba69c46",
+            "latency_ms": 0.82
+          }
+        ]
+      }
+    },
+    {
+      "run_id": "manual__2026-12-17T13:49:32.278608+00:00",
+      "states": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "published": true,
+      "candidate": "B2",
+      "passed": true,
+      "required": 10,
+      "scores": {
+        "B1": 4,
+        "B2": 10
+      },
+      "rows": {
+        "B1": [
+          {
+            "id": "01",
+            "ok": false,
+            "actual": [
+              "0x89c258537f207085:0xf25fd164736a3707",
+              "0x89c258545813c6bf:0x8ee1343834123591",
+              "0x89c25854e6657b87:0x1627fdc289dd3acf",
+              "0x89c25854e6657b87:0xed0e40a6b9508db5",
+              "0x89c25854faa8d447:0x100a2b0d8c445c5f"
+            ],
+            "expected": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "status": 200,
+            "request_id": "abb2b13bb8c048d8b819b37e407ada8e",
+            "latency_ms": 23.62
+          },
+          {
+            "id": "02",
+            "ok": false,
+            "actual": [
+              "0x89c258f86feb1ed1:0x6c2c3c20a0a0e151",
+              "0x89c266cf1ad2f943:0x7562bd2d1abef6db",
+              "0x89c25fafaee9041f:0x189e0d820ded1cf",
+              "0x89c25e4bd0beb40f:0x88dfca377e8a536f",
+              "0x89c25e2133f979af:0xa7f358088161d74f"
+            ],
+            "expected": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "status": 200,
+            "request_id": "d906179014e34673bb0114021b3f2f82",
+            "latency_ms": 11.81
+          },
+          {
+            "id": "03",
+            "ok": false,
+            "actual": [
+              "0x89c24343ab3c4adf:0xfb7370c49a9db106",
+              "0x89c244353f830641:0x7236f2dccccf97c0",
+              "0x89c25bdedbcaf647:0x469a1d01423a03f2",
+              "0x89c25e9540f32929:0xe9e262856e34ee99",
+              "0x89c2445522653dab:0xbd45b8d4c4d774c9"
+            ],
+            "expected": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "status": 200,
+            "request_id": "9b57600103814a598df33e26ef849209",
+            "latency_ms": 14.81
+          },
+          {
+            "id": "04",
+            "ok": false,
+            "actual": [
+              "0x89c28b85f2d7afa1:0xd0488f46c1ea72f7"
+            ],
+            "expected": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "status": 200,
+            "request_id": "398fd1bf737746e8acd6042b6f5a36b4",
+            "latency_ms": 10.16
+          },
+          {
+            "id": "05",
+            "ok": false,
+            "actual": [
+              "0x89c24b80f67247dd:0xec047f6a8200e4eb",
+              "0x89c24dc5c008e53b:0x9a32059ed13a9c73",
+              "0x89c24b828b7bec1f:0x5f40ef8de10fc86e",
+              "0x89c24ee689e60415:0xe6ac5a42584af919",
+              "0x89c24db67689c67f:0x3efc60e7847b0269",
+              "0x89c24bb1f341b9b9:0x9233612c1577c221",
+              "0x89c24fcaa8f9f407:0x2ab7e819b2f5c924",
+              "0x89c24dc9fe0e0905:0x48779b18622c4b45",
+              "0x89c24ec3728a0f8d:0xab351a6070cc6174",
+              "0x89c24e7172b09935:0xb24ad477ee0511d5",
+              "0x89c24dce132c593d:0x5f72e9b345084070",
+              "0x89c24c5b5e787f33:0xf9e66638bb513180",
+              "0x89c24c5da9ca654f:0x37dd51598a6a71b6",
+              "0x89c24eb5c0b9e927:0xef1353115b547e4c",
+              "0x89c24c5b856d0d8b:0x3f14f86ddfafa77e",
+              "0x89c24c5aaa944d4b:0x54c8501a9277e236",
+              "0x89c24fd33639a807:0x4418d592e7cb9dbb",
+              "0x89c3b545e3e5efef:0x696cbe1839e489fd",
+              "0x89c24bcc10f356d1:0x5e3b26f5385b085f",
+              "0x89c24c4ff0f4707f:0x766239314691417"
+            ],
+            "expected": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "status": 200,
+            "request_id": "623062fbd93c4343b38c0d934a37602f",
+            "latency_ms": 8.86
+          },
+          {
+            "id": "06",
+            "ok": false,
+            "actual": [
+              "Casa Barilla",
+              "Vapiano NYC",
+              "II Corallo Trattoria",
+              "San Marzano",
+              "Aquamarina"
+            ],
+            "expected": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "status": 200,
+            "request_id": "a104c0e3c2494b0e83acd1625a62ffba",
+            "latency_ms": 9.27
+          },
+          {
+            "id": "07",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "8741a78443554794b53b4d877fb3efc7",
+            "latency_ms": 0.93
+          },
+          {
+            "id": "08",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "01f889e84596432f9c9bb127c2006421",
+            "latency_ms": 0.71
+          },
+          {
+            "id": "09",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "7ef773b63c0c4d289a575d52fb2e1ed5",
+            "latency_ms": 0.7
+          },
+          {
+            "id": "10",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "b9c14ab7252b47de8c6419f12cd92e85",
+            "latency_ms": 0.79
+          }
+        ],
+        "B2": [
+          {
+            "id": "01",
+            "ok": true,
+            "actual": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "expected": [
+              "0x89c245017b26714d:0x75ae1394fc73e4f4",
+              "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+              "0x89c2595da1207331:0xa0c25f52779510ef",
+              "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+              "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+            ],
+            "status": 200,
+            "request_id": "0c7a16f913c6467fb92f57a219cce8cd",
+            "latency_ms": 17.19
+          },
+          {
+            "id": "02",
+            "ok": true,
+            "actual": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "expected": [
+              "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+              "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+              "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+              "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+              "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+            ],
+            "status": 200,
+            "request_id": "888450511052472eb3988c6fb8780583",
+            "latency_ms": 13.82
+          },
+          {
+            "id": "03",
+            "ok": true,
+            "actual": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "expected": [
+              "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+              "0x89c25b81a76459c9:0x534dad4f615c592",
+              "0x89c245d2284c72ab:0xc828cfc4cec75907",
+              "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+              "0x89c244cc69395e49:0x4453d882d6e5a949"
+            ],
+            "status": 200,
+            "request_id": "e55af7400e93485e898ba34a386e9ccc",
+            "latency_ms": 14.05
+          },
+          {
+            "id": "04",
+            "ok": true,
+            "actual": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "expected": [
+              "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+            ],
+            "status": 200,
+            "request_id": "db5731e399f347198ea05d47b384f242",
+            "latency_ms": 9.79
+          },
+          {
+            "id": "05",
+            "ok": true,
+            "actual": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "expected": [
+              "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+              "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+              "0x89c24d1a17be7f53:0xef858ef3172303db",
+              "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+              "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+              "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+              "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+              "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+              "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+              "0x89c24fb53b1d917d:0xeafd840a52c05717",
+              "0x89c24afc01322e1d:0x7478768371fc9c93",
+              "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+              "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+              "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+              "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+              "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+              "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+              "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+              "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+              "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+            ],
+            "status": 200,
+            "request_id": "cf34945a896847dea6c53d676e24d332",
+            "latency_ms": 9.03
+          },
+          {
+            "id": "06",
+            "ok": true,
+            "actual": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "expected": [
+              "Pisillo",
+              "Non Solo Piada",
+              "II Corallo Trattoria",
+              "Farina",
+              "San Marzano"
+            ],
+            "status": 200,
+            "request_id": "4c2622bd86d54a12b1193ed934125a82",
+            "latency_ms": 9.31
+          },
+          {
+            "id": "07",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "352a7e8e1e8044a78fb4b4867c8d3711",
+            "latency_ms": 0.87
+          },
+          {
+            "id": "08",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "fd9ab2e0c56643069061bd1039216541",
+            "latency_ms": 0.8
+          },
+          {
+            "id": "09",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "9e19aa41edd540ec954cbf8fd0c8334d",
+            "latency_ms": 0.69
+          },
+          {
+            "id": "10",
+            "ok": true,
+            "actual": 422,
+            "expected": 422,
+            "status": 422,
+            "request_id": "4823453b72134a7d99f7efd0fc0eb891",
+            "latency_ms": 0.7
+          }
+        ]
+      }
+    }
+  ],
+  "source": {
+    "commit": "d087686d789080797d19b99b98867a77e2b5b76d",
+    "dirty": false,
+    "api_image": "sha256:b418648b2e5b4360e975d99c4960f91051c593d571032b18818d2aca86e938ed",
+    "model_version": "1",
+    "database": "ea824fa63a645c66c0601cd0534e5314bb80d0fa0ffc33041502154ab34b6d23",
+    "eval_sha256": "18d1899d48afb2c407adae26e9c8dc656c6d31337b54f0b0ffa50fa0ec9ba0fc",
+    "code_sha256": {
+      "run_airflow.py": "aab2efa5787b9e10251bddf76d152d599f216d451a9cab9e4b3f1d3e65a7f6b6",
+      "nyc_release.py": "e698519459469b7282720671f9d842cda25283c8edeb5ccfd0bed187e67e37ba"
+    },
+    "cases": [
+      {
+        "id": "01",
+        "category": "normal",
+        "input": {
+          "borough": "Manhattan",
+          "limit": 5
+        },
+        "expected": "adjusted_top",
+        "ids": [
+          "0x89c245017b26714d:0x75ae1394fc73e4f4",
+          "0x89c259827f0ae6f3:0x129e0672bd444ff0",
+          "0x89c2595da1207331:0xa0c25f52779510ef",
+          "0x89c25bb3fd69cadf:0xb2222ccfa1bf32ac",
+          "0x89c2590f9d5fe341:0xdba0a50dec0dce97"
+        ]
+      },
+      {
+        "id": "02",
+        "category": "normal",
+        "input": {
+          "borough": "Queens",
+          "limit": 5
+        },
+        "expected": "adjusted_top",
+        "ids": [
+          "0x89c25fbd19c02aa5:0x55a69d5656a84021",
+          "0x89c25fb4ed94fe2d:0xf29ca4b1484007ce",
+          "0x89c26130ea2d3f11:0xf8b30be40de2d599",
+          "0x89c25d56e792985d:0xbe283d17c25d2f7d",
+          "0x89c289e79cdf0cfd:0xc1c677cc47ab3131"
+        ]
+      },
+      {
+        "id": "03",
+        "category": "normal",
+        "input": {
+          "borough": "Brooklyn",
+          "limit": 5
+        },
+        "expected": "adjusted_top",
+        "ids": [
+          "0x89c25b3c7e991bd1:0xa4e4f89429ea7bc2",
+          "0x89c25b81a76459c9:0x534dad4f615c592",
+          "0x89c245d2284c72ab:0xc828cfc4cec75907",
+          "0x89c25bd1e5fdff0d:0xb591a60761e428a3",
+          "0x89c244cc69395e49:0x4453d882d6e5a949"
+        ]
+      },
+      {
+        "id": "04",
+        "category": "boundary",
+        "input": {
+          "borough": "Bronx",
+          "limit": 1
+        },
+        "expected": "adjusted_top",
+        "ids": [
+          "0x89c2f362b7dd5aab:0x51e137a2003b75be"
+        ]
+      },
+      {
+        "id": "05",
+        "category": "boundary",
+        "input": {
+          "borough": "Staten Island",
+          "limit": 20
+        },
+        "expected": "adjusted_top",
+        "ids": [
+          "0x89c24bb830365a57:0x6e01dab75b5af1e6",
+          "0x89c24d1a7a937da9:0xf017d50906cef6d3",
+          "0x89c24d1a17be7f53:0xef858ef3172303db",
+          "0x89c24fc1087e5479:0xf4f9a8b88bc5c83d",
+          "0x89c24c2a36b67ec9:0xaa44940c6b11f243",
+          "0x89c24e4af64de919:0xb8b9fbaa26f3489f",
+          "0x89c24f08d2fcb973:0x6dd29885ade5d72d",
+          "0x89c24f8dfb9d639b:0xb2c9f5f751412689",
+          "0x89c24e5108dbf079:0xbcf093749fb0faf3",
+          "0x89c24fb53b1d917d:0xeafd840a52c05717",
+          "0x89c24afc01322e1d:0x7478768371fc9c93",
+          "0x89c24e6c3aee7c0f:0xdd6a9fea63b0ea1",
+          "0x89c24f3941cf0187:0xd0a5bc181ad2bd8d",
+          "0x89c24dbcabc24381:0x8544e9e0c48e4dc6",
+          "0x89c3b575cfaa0ca9:0x9ea55125f99e90aa",
+          "0x89c24fefb80bccc3:0xc5b6fd194a3a62a3",
+          "0x89c24f4d71c50af3:0xf4ce3ac35eb3829d",
+          "0x89c24ec88c6ccea7:0x96f0206ed94dee19",
+          "0x89c24dc5bb50e3a9:0x1068828a3b8a1020",
+          "0x89c24ee78d4243b1:0xa8ec87cff5983b9"
+        ]
+      },
+      {
+        "id": "06",
+        "category": "normal",
+        "input": {
+          "borough": "Manhattan",
+          "venue_types": [
+            "Restaurant"
+          ],
+          "cuisines": [
+            "Italian"
+          ],
+          "max_price_level": 1,
+          "limit": 5
+        },
+        "expected": [
+          "Pisillo",
+          "Non Solo Piada",
+          "II Corallo Trattoria",
+          "Farina",
+          "San Marzano"
+        ]
+      },
+      {
+        "id": "07",
+        "category": "invalid",
+        "input": {
+          "limit": 0
+        },
+        "expected": 422
+      },
+      {
+        "id": "08",
+        "category": "invalid",
+        "input": {
+          "limit": 21
+        },
+        "expected": 422
+      },
+      {
+        "id": "09",
+        "category": "invalid",
+        "input": {
+          "max_price_level": 5
+        },
+        "expected": 422
+      },
+      {
+        "id": "10",
+        "category": "invalid",
+        "input": {
+          "limit": "5"
+        },
+        "expected": 422
+      }
+    ]
+  },
+  "files": {
+    "pipeline/ranker.jsonl": "18d1899d48afb2c407adae26e9c8dc656c6d31337b54f0b0ffa50fa0ec9ba0fc",
+    "pipeline/run_airflow.py": "aab2efa5787b9e10251bddf76d152d599f216d451a9cab9e4b3f1d3e65a7f6b6",
+    "dags/nyc_release.py": "e698519459469b7282720671f9d842cda25283c8edeb5ccfd0bed187e67e37ba",
+    "api/main.py": "932f05b709fcd1f8b88db2d60fc110d6eb9302dea0bda02d49743c55fb482cca",
+    "Dockerfile": "4a6eb1c6bd28cef98b1eeca2382e5b71a5112b5d8842e765f78b06a781b4500c",
+    "requirements-api.txt": "3b7e5900cdf12326611e7c53ef344deae06cccc2cbb9ec920afc71afdc9b0da1"
+  }
+}

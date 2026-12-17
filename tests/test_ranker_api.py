@@ -52,3 +52,21 @@ def test_rank_unavailable(client):
     r = client.post('/rank', json={'borough': 'unavailable'})
     assert r.status_code == 503
     assert r.json()['detail'] == 'Ranking model unavailable'
+
+
+def test_service_routes(client):
+    assert client.get('/health').json() == {'status': 'ok', 'model_version': '1'}
+    assert client.get('/version').json()['model_version'] == '1'
+    r = client.post('/predict', json={'limit': 5})
+    assert r.status_code == 200 and r.headers['X-Request-ID']
+    assert r.json()['model_version'] == '1'
+
+
+def test_empty_requests_never_call_model():
+    from unittest.mock import Mock
+    model = Mock()
+    with TestClient(create_app(lambda: (model, '1'))) as c:
+        for path in ('/predict', '/rank'):
+            for data in (None, {}, {'borough': None}):
+                assert c.post(path, json=data).status_code == 422
+    model.predict.assert_not_called()

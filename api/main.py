@@ -32,6 +32,37 @@ class RankRequest(BaseModel):
     ranking_method: Literal['B1', 'B2'] = 'B2'
 
 
+_portable_dir = None
+
+
+def _portable_path(local):
+    """Keep the mounted MLflow model read-only and reuse its artifact files."""
+    global _portable_dir
+    from pathlib import Path, PureWindowsPath
+    from tempfile import TemporaryDirectory
+    import yaml
+
+    root = Path(local).resolve()
+    if os.name != 'posix' or not (root / 'MLmodel').is_file():
+        return local
+    config = yaml.safe_load((root / 'MLmodel').read_text(encoding='utf-8'))
+    flavor = config['flavors']['python_function']
+    code = flavor.get('model_code_path')
+    if not code or not PureWindowsPath(code).drive:
+        return local
+    filename = PureWindowsPath(code).name
+    if filename != 'ranker_model.py' or not (root / filename).is_file():
+        raise FileNotFoundError('Expected packaged ranker_model.py')
+    _portable_dir = TemporaryDirectory(prefix='nyc-model-')
+    stage = Path(_portable_dir.name)
+    for item in root.iterdir():
+        if item.name not in ('MLmodel', '__pycache__'):
+            (stage / item.name).symlink_to(item)
+    flavor['model_code_path'] = filename
+    (stage / 'MLmodel').write_text(yaml.safe_dump(config, sort_keys=False), encoding='utf-8')
+    return str(stage)
+
+
 def load_ranker():
     import mlflow
     # Optional local, explicitly versioned package for offline container deployment.
@@ -40,7 +71,7 @@ def load_ranker():
         version = os.environ['RANKER_MODEL_VERSION']
         if not version.isdigit() or int(version) < 1:
             raise ValueError('A positive registered model version is required')
-        return mlflow.pyfunc.load_model(local), version
+        return mlflow.pyfunc.load_model(_portable_path(local)), version
     mlflow.set_tracking_uri(os.getenv('MLFLOW_TRACKING_URI', 'http://127.0.0.1:5000'))
     version = mlflow.MlflowClient().get_model_version_by_alias(MODEL_NAME, 'champion')
     if version.status != 'READY':
@@ -69,9 +100,9 @@ def create_app(loader=load_ranker):
             response.headers['X-Request-ID'] = request_id
             return response
         finally:
-            if request.url.path == '/rank':
+            if request.url.path in ('/rank', '/predict', '/health', '/version'):
                 logger.info('rank_request %s', json.dumps({
-                    'request_id': request_id,
+                    'request_id': request_id, 'path': request.url.path,
                     'model_version': getattr(app.state, 'version', None),
                     'status_code': status,
                     'latency_ms': round((time.perf_counter() - started) * 1000, 2),
@@ -82,8 +113,23 @@ def create_app(loader=load_ranker):
         # Do not echo arbitrary input or log request bodies.
         return JSONResponse(status_code=422, content={'detail': 'Invalid ranking parameters'})
 
-    @app.post('/rank')
+    @app.get('/health')
+    def health():
+        return {'status': 'ok', 'model_version': app.state.version}
+
+    @app.get('/version')
+    def version():
+        return {'model_name': MODEL_NAME, 'model_version': app.state.version}
+
+    class Prediction(BaseModel):
+        model_version: str
+        result: dict
+
+    @app.post('/predict', response_model=Prediction)
+    @app.post('/rank', include_in_schema=False)
     def rank(query: RankRequest):
+        if not any(getattr(query, k) is not None for k in query.model_fields_set):
+            raise HTTPException(422, 'Provide at least one ranking parameter')
         frame = pd.DataFrame({'request_json': [query.model_dump_json()]})
         try:
             with app.state.lock:

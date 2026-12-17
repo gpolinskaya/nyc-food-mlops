@@ -1,0 +1,223 @@
+{
+  "utc": "2026-12-17T14:30:57.145218+00:00",
+  "base_commit": "7f6013b1208d2c0c6443e3162c474a7ff1ff5322",
+  "code": {
+    "check_release.py": "94d4f867ea263b1efe6627dc00f67459fb449ae9a425fd7aa21322f68c6867d3",
+    "Dockerfile": "ce8cac27f516ac7fc24d66a93bee32eb554777dc37f4c49ae74cbbb91748e72c",
+    "monitored.py": "3b48e48b3ce71792c543ef3df034d7942d7dfc1f66e00c95bca566a9e98f0341"
+  },
+  "cpu_limit": 2,
+  "memory_limit": "2g",
+  "runs": [
+    {
+      "summary": {
+        "phase": "baseline",
+        "service": "v1",
+        "model_version": "1",
+        "success": 5,
+        "expected_422": 1,
+        "errors_5xx": 0,
+        "mean_api_ms": 9.04
+      },
+      "image": "sha256:b418648b2e5b4360e975d99c4960f91051c593d571032b18818d2aca86e938ed",
+      "requests": [
+        {
+          "request_id": "fc017d78d1f0427784ca25bb4594fd31",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 11.301,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 10.02
+        },
+        {
+          "request_id": "5a7797f4f54540dfb2ac19d96fe37acb",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 11.216,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 9.85
+        },
+        {
+          "request_id": "f7101a0fa5bf430a96573c280386f332",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 9.902,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.47
+        },
+        {
+          "request_id": "367ef2a1d900447299e0dabd39bbcf50",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 9.882,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.48
+        },
+        {
+          "request_id": "5979c54487dc4fbc8beded772b6bf0dd",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 9.669,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.4
+        },
+        {
+          "request_id": "473ffed4c2f444e7b433921af84cbd46",
+          "input_bytes": 11,
+          "status_code": 422,
+          "elapsed_ms": 1.313,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 0.28
+        }
+      ]
+    },
+    {
+      "summary": {
+        "phase": "release",
+        "service": "v2",
+        "model_version": "1",
+        "success": 5,
+        "expected_422": 1,
+        "errors_5xx": 0,
+        "mean_api_ms": 9.05,
+        "mean_inference_ms": 7.782
+      },
+      "image": "sha256:15bfce0900c1d93756c67b2dbea1867f8924c2ff84c3156b6f5f71b76118b662",
+      "requests": [
+        {
+          "request_id": "8d29269b99ad4f01ba4749f7b50bb152",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 10.801,
+          "inference_ms": 7.841,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 9.54
+        },
+        {
+          "request_id": "2ee1a00fdd9c45d4846b4844a5d1dd4d",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 11.846,
+          "inference_ms": 9.183,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 10.32
+        },
+        {
+          "request_id": "6d5b689a926a47128f60a0f8c67f3cd1",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 9.356,
+          "inference_ms": 6.962,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.11
+        },
+        {
+          "request_id": "96aaa935fd4d42a4b3585b1aaccef434",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 10.117,
+          "inference_ms": 7.507,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.6
+        },
+        {
+          "request_id": "b2fb2d6c99094a64b3bd3ee7b4ef768d",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 10.063,
+          "inference_ms": 7.419,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.7
+        },
+        {
+          "request_id": "b22d97b093034535b603f25f5d9ae858",
+          "input_bytes": 11,
+          "status_code": 422,
+          "elapsed_ms": 1.534,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 0.34
+        }
+      ]
+    },
+    {
+      "summary": {
+        "phase": "rollback",
+        "service": "v1",
+        "model_version": "1",
+        "success": 5,
+        "expected_422": 1,
+        "errors_5xx": 0,
+        "mean_api_ms": 8.59
+      },
+      "image": "sha256:b418648b2e5b4360e975d99c4960f91051c593d571032b18818d2aca86e938ed",
+      "requests": [
+        {
+          "request_id": "33766b02d0f94f128890d7ee24cbc66c",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 11.685,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 10.69
+        },
+        {
+          "request_id": "294d1b9d30a74cdab4225cc8a0f5cbbb",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 9.233,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.18
+        },
+        {
+          "request_id": "2abe9c1d2dd749de8094591c874f9dc4",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 8.415,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 7.42
+        },
+        {
+          "request_id": "632e4c6ab9774e9081bfbe80f88d6a53",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 9.901,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 8.84
+        },
+        {
+          "request_id": "025565d859384e1fafa9550d1e446f58",
+          "input_bytes": 127,
+          "status_code": 200,
+          "elapsed_ms": 8.879,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 7.83
+        },
+        {
+          "request_id": "dec106d7f3e04948a08d8ee52db149bb",
+          "input_bytes": 11,
+          "status_code": 422,
+          "elapsed_ms": 1.236,
+          "path": "/predict",
+          "model_version": "1",
+          "latency_ms": 0.31
+        }
+      ]
+    }
+  ]
+}

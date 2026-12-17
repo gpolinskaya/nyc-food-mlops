@@ -1,0 +1,42 @@
+{
+  "experiment": "NYC Food Agent",
+  "source": "Re-scored Airflow responses, no new inference",
+  "model": "NYC Food Ranker",
+  "model_version": "1",
+  "packaging_run": "3d62966371d74e9bb771e23004ddeee6",
+  "eval_commit": "d087686d789080797d19b99b98867a77e2b5b76d",
+  "eval_sha256": "18d1899d48afb2c407adae26e9c8dc656c6d31337b54f0b0ffa50fa0ec9ba0fc",
+  "database_sha256": "ea824fa63a645c66c0601cd0534e5314bb80d0fa0ffc33041502154ab34b6d23",
+  "runs": [
+    {
+      "method": "B1",
+      "role": "baseline",
+      "airflow_run": "manual__2026-12-17T13:48:32.278608+00:00",
+      "decision": "BLOCK",
+      "metrics": {
+        "case_pass_rate": 0.4,
+        "passed_cases": 4,
+        "total_cases": 10,
+        "exact_lists": 0,
+        "rejected_invalid": 4,
+        "mean_valid_api_ms": 14.087
+      },
+      "run_id": "46a007546f234a53a95b9aca44dc44cc"
+    },
+    {
+      "method": "B2",
+      "role": "candidate",
+      "airflow_run": "manual__2026-12-17T13:47:32.278608+00:00",
+      "decision": "PASS",
+      "metrics": {
+        "case_pass_rate": 1.0,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "exact_lists": 6,
+        "rejected_invalid": 4,
+        "mean_valid_api_ms": 13.743
+      },
+      "run_id": "dd9e607a527540b8a857d7e7d81a2f8d"
+    }
+  ]
+}
